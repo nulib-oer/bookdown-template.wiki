@@ -1,4 +1,4 @@
-# Accessibility Best Practices
+
 
 ## Basic Open Textbook Outline
 
